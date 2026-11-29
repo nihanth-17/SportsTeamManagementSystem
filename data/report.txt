@@ -1,0 +1,11 @@
+
+========== PRACTICE GROUP REPORT ==========
+Slot 1 : Rahul (Attacker)
+Slot 2 : Arjun (Defender)
+Slot 3 : Kiran (Attacker)
+Slot 4 : Vikram (Defender)
+Slot 5 : Suresh (Attacker)
+-------------------------------------------
+Selected Players      : 5
+Total Group Rating    : 124
+Average Player Rating : 24.80
